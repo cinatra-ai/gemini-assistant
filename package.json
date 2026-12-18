@@ -4,6 +4,9 @@
   "license": "Apache-2.0",
   "description": "Gemini conversational assistant for Cinatra, backed by the @cinatra-ai/gemini-connector.",
   "type": "module",
+  "scripts": {
+    "test": "sh -c 'node --test' --"
+  },
   "files": [
     "cinatra"
   ],
